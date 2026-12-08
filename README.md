@@ -24,7 +24,7 @@ python tools/prepare_boundary_targets.py
 
 ## Released models
 
-Download the model files from [GitHub Releases](../../releases) into the project directory. `weights.json` records the validation mIoU and SHA-256 digest for each file.
+Download the model files from [GitHub Releases](https://github.com/zynaicj/BSCNet-Reproduction/releases) into the project directory. `weights.json` records the validation mIoU and SHA-256 digest for each file.
 
 | Model | Configuration | Weight file |
 |---|---|---|
