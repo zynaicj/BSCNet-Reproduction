@@ -1,0 +1,14 @@
+{
+  "name": "san",
+  "repo": "https://github.com/MendelXu/SAN",
+  "commit": "e19262d1a23992fc2cef934d6756b89ff50fe5c3",
+  "archive_sha256": "a0d93b21ff211c3ee73a63e3e46f58a693009a6016c671408eac6ae9717670b7",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "retrieved": "2026-11-23"
+}

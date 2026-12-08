@@ -1,0 +1,22 @@
+{
+  "SegFormer-B0-SUIM": {
+    "file": "SegFormer-B0-SUIM.pth",
+    "mIoU": 64.27,
+    "sha256": "0c9c940e11df1548c41b144d5e0263ee2022ba45c952e34475dc33252309fd47"
+  },
+  "BSCNet-SUIM": {
+    "file": "BSCNet-SUIM.pth",
+    "mIoU": 67.18,
+    "sha256": "861b935b79c339d33448b93f5e644d22d4fdcbdfa2541d7a9d0ce79039dd3fd6"
+  },
+  "SegFormer-B0-DUT-USEG": {
+    "file": "SegFormer-B0-DUT-USEG.pth",
+    "mIoU": 63.43,
+    "sha256": "a19073e7b7c4da57a26a169c54937a90cfd3c7995545be7c6cb10a2752065451"
+  },
+  "BSCNet-DUT-USEG": {
+    "file": "BSCNet-DUT-USEG.pth",
+    "mIoU": 68.54,
+    "sha256": "db3dc15ad99d563b9de179079c5e607f869302f7add306b357df9317a068a19d"
+  }
+}

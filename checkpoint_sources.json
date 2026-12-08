@@ -1,0 +1,37 @@
+[
+  {
+    "path": "checkpoints/mit_b0_20220624-7e0fe6dd.pth",
+    "url": "https://download.openmmlab.com/mmsegmentation/v0.5/pretrain/segformer/mit_b0_20220624-7e0fe6dd.pth",
+    "sha256": "7e0fe6dd43f88b9f7f718ddeec691f00711490058ea17882d9027c822f2f48a8"
+  },
+  {
+    "path": "checkpoints/comparisons/clip_vit-base-patch16-224_3rdparty-d08f8887.pth",
+    "url": "https://download.openmmlab.com/mmsegmentation/v0.5/san/clip_vit-base-patch16-224_3rdparty-d08f8887.pth",
+    "sha256": "d08f888775b8e1114b051bafabc7a8904eedd4597a40bebd7b1b014db53db7a8"
+  },
+  {
+    "path": "checkpoints/comparisons/hrnetv2_w18-00eb2006.pth",
+    "url": "https://download.openmmlab.com/pretrain/third_party/hrnetv2_w18-00eb2006.pth",
+    "sha256": "00eb200687c1ed1fc1042767e5b965052f4c7338823ba4d36a790979a078b36b"
+  },
+  {
+    "path": "checkpoints/comparisons/hrnetv2_w32-dc9eeb4f.pth",
+    "url": "https://download.openmmlab.com/pretrain/third_party/hrnetv2_w32-dc9eeb4f.pth",
+    "sha256": "dc9eeb4f307e3f9bd6e7a13e546962bd8c578db1ca9caed6f7fff71770beb7bb"
+  },
+  {
+    "path": "checkpoints/comparisons/resnet50-19c8e357.pth",
+    "url": "https://download.pytorch.org/models/resnet50-19c8e357.pth",
+    "sha256": "19c8e3572231adff6824a2da93fd67b5986919a2e65f8b6007eab4edee220097"
+  },
+  {
+    "path": "checkpoints/comparisons/resnet50_v1c-2cccc1ad.pth",
+    "url": "https://download.openmmlab.com/pretrain/third_party/resnet50_v1c-2cccc1ad.pth",
+    "sha256": "2cccc1addc29e23a0df3963d209f997f1e51d590c5b7af60632ca089e5316a8e"
+  },
+  {
+    "path": "checkpoints/comparisons/vgg16-397923af.pth",
+    "url": "https://download.pytorch.org/models/vgg16-397923af.pth",
+    "sha256": "397923af8e79cdbb6a7127f12361acd7a2f83e06b05044ddf496e83de57a5bf0"
+  }
+]

@@ -1,0 +1,126 @@
+_base_ = '../local/baseline_useg_16val.py'
+custom_hooks = [
+    dict(type='ValidationHistoryHook'),
+    dict(
+        by_epoch=False,
+        filename_tmpl='recovery_iter_{}.pth',
+        interval=500,
+        max_keep_ckpts=2,
+        out_dir='./total_train/useg_compare_hrnet_w18/recovery',
+        save_best=None,
+        save_last=True,
+        save_optimizer=True,
+        save_param_scheduler=True,
+        type='CheckpointHook'),
+]
+custom_imports = dict(
+    allow_failed_imports=False,
+    imports=[
+        'tools.my_tools.validation_history_hook',
+        'tools.my_tools.paper_comparison_models',
+    ])
+model = dict(
+    _delete_=True,
+    backbone=dict(
+        extra=dict(
+            stage1=dict(
+                block='BOTTLENECK',
+                num_blocks=(4, ),
+                num_branches=1,
+                num_channels=(64, ),
+                num_modules=1),
+            stage2=dict(
+                block='BASIC',
+                num_blocks=(
+                    4,
+                    4,
+                ),
+                num_branches=2,
+                num_channels=(
+                    18,
+                    36,
+                ),
+                num_modules=1),
+            stage3=dict(
+                block='BASIC',
+                num_blocks=(
+                    4,
+                    4,
+                    4,
+                ),
+                num_branches=3,
+                num_channels=(
+                    18,
+                    36,
+                    72,
+                ),
+                num_modules=4),
+            stage4=dict(
+                block='BASIC',
+                num_blocks=(
+                    4,
+                    4,
+                    4,
+                    4,
+                ),
+                num_branches=4,
+                num_channels=(
+                    18,
+                    36,
+                    72,
+                    144,
+                ),
+                num_modules=3)),
+        norm_cfg=dict(requires_grad=True, type='BN'),
+        norm_eval=False,
+        type='HRNet',
+        with_cp=True),
+    data_preprocessor=dict(
+        bgr_to_rgb=True,
+        mean=[
+            123.675,
+            116.28,
+            103.53,
+        ],
+        pad_val=0,
+        seg_pad_val=255,
+        size=(
+            480,
+            640,
+        ),
+        std=[
+            58.395,
+            57.12,
+            57.375,
+        ],
+        type='SegDataPreProcessor'),
+    decode_head=dict(
+        align_corners=False,
+        channels=270,
+        concat_input=False,
+        dropout_ratio=-1,
+        in_channels=[
+            18,
+            36,
+            72,
+            144,
+        ],
+        in_index=(
+            0,
+            1,
+            2,
+            3,
+        ),
+        input_transform='resize_concat',
+        kernel_size=1,
+        loss_decode=dict(
+            loss_weight=1.0, type='CrossEntropyLoss', use_sigmoid=False),
+        norm_cfg=dict(requires_grad=True, type='BN'),
+        num_classes=5,
+        num_convs=1,
+        type='FCNHead'),
+    pretrained='checkpoints/comparisons/hrnetv2_w18-00eb2006.pth',
+    test_cfg=dict(mode='whole'),
+    train_cfg=dict(),
+    type='EncoderDecoder')
+work_dir = './total_train/useg_compare_hrnet_w18'

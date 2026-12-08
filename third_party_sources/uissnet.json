@@ -1,0 +1,14 @@
+{
+  "name": "uissnet",
+  "repo": "https://github.com/Hezhiqian97/UISS-Net",
+  "commit": "62ee7aa4cbc3001ad19df62f0dae08d38e3fd1bf",
+  "archive_sha256": "07c31498dc6e7a89198a059f50e5446f253c370f04d5ad78630cb6d510daeb74",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "retrieved": "2026-11-23"
+}

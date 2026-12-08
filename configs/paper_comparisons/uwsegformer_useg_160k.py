@@ -1,0 +1,90 @@
+_base_ = '../local/baseline_useg_16val.py'
+custom_hooks = [
+    dict(type='ValidationHistoryHook'),
+    dict(
+        by_epoch=False,
+        filename_tmpl='recovery_iter_{}.pth',
+        interval=500,
+        max_keep_ckpts=2,
+        out_dir='./total_train/useg_compare_uwsegformer/recovery',
+        save_best=None,
+        save_last=True,
+        save_optimizer=True,
+        save_param_scheduler=True,
+        type='CheckpointHook'),
+]
+custom_imports = dict(
+    allow_failed_imports=False,
+    imports=[
+        'tools.my_tools.validation_history_hook',
+        'tools.my_tools.paper_comparison_models',
+    ])
+model = dict(
+    _delete_=True,
+    backbone=dict(
+        kind='uwsegformer',
+        num_classes=5,
+        pretrained='checkpoints/mit_b0_20220624-7e0fe6dd.pth',
+        type='PaperWholeNetwork',
+        with_cp=True),
+    data_preprocessor=dict(
+        bgr_to_rgb=True,
+        mean=[
+            123.675,
+            116.28,
+            103.53,
+        ],
+        pad_val=0,
+        seg_pad_val=255,
+        size=(
+            480,
+            640,
+        ),
+        std=[
+            58.395,
+            57.12,
+            57.375,
+        ],
+        test_cfg=dict(size=(
+            480,
+            640,
+        )),
+        type='SegDataPreProcessor'),
+    decode_head=dict(
+        align_corners=False,
+        channels=128,
+        dropout_ratio=0.1,
+        feature_strides=[
+            4,
+            8,
+            16,
+            32,
+        ],
+        in_channels=[
+            32,
+            64,
+            160,
+            256,
+        ],
+        in_index=[
+            0,
+            1,
+            2,
+            3,
+        ],
+        loss_decode=dict(
+            loss_weight=1.0, type='CrossEntropyLoss', use_sigmoid=False),
+        norm_cfg=dict(requires_grad=True, type='BN'),
+        num_classes=5,
+        type='PaperUWMAAHead'),
+    pretrained=None,
+    test_cfg=dict(crop_size=(
+        480,
+        640,
+    ), mode='slide', stride=(
+        320,
+        448,
+    )),
+    train_cfg=dict(),
+    type='EncoderDecoder')
+work_dir = './total_train/useg_compare_uwsegformer'

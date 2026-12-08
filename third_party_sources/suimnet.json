@@ -1,0 +1,14 @@
+{
+  "name": "suimnet",
+  "repo": "https://github.com/xahidbuffon/SUIM",
+  "commit": "59f7cb0d4d13289434ad6e3ab162ab7a5dcc5c84",
+  "archive_sha256": "577e8e3c15b777a871426d87219f20da46a1fd5ef34e6b603a00935d186b127d",
+  "license": {
+    "key": "other",
+    "name": "Other",
+    "spdx_id": "NOASSERTION",
+    "url": null,
+    "node_id": "MDc6TGljZW5zZTA="
+  },
+  "retrieved": "2026-11-23"
+}
