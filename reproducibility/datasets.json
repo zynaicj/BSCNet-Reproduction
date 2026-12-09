@@ -1,0 +1,120 @@
+{
+  "SUIM": {
+    "splits": {
+      "train": {
+        "file": "data/SUIM/splits/train.txt",
+        "count": 1220,
+        "sha256": "10901d544a252477dc67ee61aa0840e152a7aafde0e07e2cd3cb8459a93b673f"
+      },
+      "val": {
+        "file": "data/SUIM/splits/val.txt",
+        "count": 305,
+        "sha256": "22da84f8133dda61803c034b27f6d55804e9b9b002e5f091927a6f2cbacf337b"
+      }
+    },
+    "classes": [
+      "background",
+      "human_diver",
+      "aquatic_plants",
+      "wrecks_ruins",
+      "robots",
+      "reefs",
+      "fish",
+      "sea_floor"
+    ],
+    "palette": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        255,
+        0,
+        0
+      ],
+      [
+        0,
+        255,
+        0
+      ],
+      [
+        255,
+        255,
+        0
+      ],
+      [
+        0,
+        0,
+        255
+      ],
+      [
+        255,
+        0,
+        255
+      ],
+      [
+        0,
+        255,
+        255
+      ],
+      [
+        128,
+        128,
+        128
+      ]
+    ],
+    "reduce_zero_label": false,
+    "ignore_index": 255
+  },
+  "DUT-USEG": {
+    "splits": {
+      "train": {
+        "file": "data/USEG/ImageSets/Segmentation/train.txt",
+        "count": 1338,
+        "sha256": "67a990bf02fc633884710500b656cd421f703191f02ad683bd052d0e9c2f5561"
+      },
+      "val": {
+        "file": "data/USEG/ImageSets/Segmentation/val.txt",
+        "count": 149,
+        "sha256": "204963fcccaf4cb13674c70260b739735066fc9a0767df886bddb5dfc9fef19f"
+      }
+    },
+    "classes": [
+      "background",
+      "holothurian",
+      "echinus",
+      "scallop",
+      "starfish"
+    ],
+    "palette": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        255,
+        0,
+        0
+      ],
+      [
+        0,
+        255,
+        0
+      ],
+      [
+        0,
+        0,
+        255
+      ],
+      [
+        255,
+        255,
+        0
+      ]
+    ],
+    "reduce_zero_label": false,
+    "ignore_index": 255
+  }
+}

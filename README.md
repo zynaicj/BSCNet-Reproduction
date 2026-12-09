@@ -45,3 +45,7 @@ The adapted UWSegFormer implementation is generated locally from the pinned upst
 ## Attribution
 
 This project extends [MMSegmentation](https://github.com/open-mmlab/mmsegmentation) under its Apache 2.0 license. Changes for BSCNet include a boundary head and loss, training mask transforms, the SG-PCF decoder, the residual ASPP context module, and the SUIM and DUT-USEG dataset integrations. The UISS-Net adapter follows the upstream MIT license included with its source files.
+
+## Reproducibility record
+
+See [the environment, dataset and resolved configuration records](reproducibility/README.md).

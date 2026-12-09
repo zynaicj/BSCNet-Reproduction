@@ -1,0 +1,412 @@
+[
+  {
+    "config": "configs/local/baseline_suim_16val.py",
+    "resolved_config": "reproducibility/resolved_configs/local/baseline_suim_16val.py",
+    "sha256": "61e60db8b01b1e1380985bb493ff34be0b39428bfa9511c47eb0d77b744eaf63",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/baseline_useg_16val.py",
+    "resolved_config": "reproducibility/resolved_configs/local/baseline_useg_16val.py",
+    "sha256": "acd8e30c4e7344e1ec552f7ea37197619497435a122d04632255bd7e05580f74",
+    "dataset": "DUT-USEG",
+    "seed": 1238453581,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/bscnet_suim_from_imagenet.py",
+    "resolved_config": "reproducibility/resolved_configs/local/bscnet_suim_from_imagenet.py",
+    "sha256": "c723a538b232969adfcf0f741074801060f08968be6a5ee6c83faf08e196af00",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/bscnet_suim_from_imagenet_rerun01.py",
+    "resolved_config": "reproducibility/resolved_configs/local/bscnet_suim_from_imagenet_rerun01.py",
+    "sha256": "ca47802013cd62df81eac6053e0d8c50a51fe34cc8f27b00d06f963d3e297eaa",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/bscnet_useg_from_imagenet.py",
+    "resolved_config": "reproducibility/resolved_configs/local/bscnet_useg_from_imagenet.py",
+    "sha256": "96e1b5edde6c1baa2cca4b4b27cf4a7a647d5cb60704456aa987acd4b8701b45",
+    "dataset": "DUT-USEG",
+    "seed": 1238453581,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/bscnet_useg_from_imagenet_rerun01.py",
+    "resolved_config": "reproducibility/resolved_configs/local/bscnet_useg_from_imagenet_rerun01.py",
+    "sha256": "31a636c571ff6342482d848fb6f3747d0f94c25eece2a6eaf5457e69e5aeb6ba",
+    "dataset": "DUT-USEG",
+    "seed": 1238453581,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_01_smbas.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_01_smbas.py",
+    "sha256": "e99a56d3a2d44951844580adb65a3016c2ac0e02eac2769ad1f21b60c1a6da83",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_02_csda.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_02_csda.py",
+    "sha256": "89a2bd4402f0ba7b313c8f3ec7e0283bf9dd278538250ae822b9e11f48378159",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_03_mcar.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_03_mcar.py",
+    "sha256": "db04cc358620647cb718e01c697d0537d638f92b8d6158deb217415608b46528",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_04_smbas_csda.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_04_smbas_csda.py",
+    "sha256": "723177f4e71797ca5744f53ee0825809595a9cefab991a22576ab98b033ac52b",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_05_smbas_mcar.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_05_smbas_mcar.py",
+    "sha256": "536ea38d7e87e4adb7ecba288c8cc124cd8ca96306bcaa6e6529a65546f6414c",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_06_csda_mcar.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_06_csda_mcar.py",
+    "sha256": "97f06095ccc94adbce8c39cdb55ff36a3d14af8bbcde67bd0e89efbb26140d6a",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_07_smbas_w05.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_07_smbas_w05.py",
+    "sha256": "ae847e4ef86c8dc742f8be24aba5dcba513adbe9d1177bcaed621691ab0983de",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_08_smbas_w20.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_08_smbas_w20.py",
+    "sha256": "b6b1e2786d22fdb8f899e4474625e36505869f428045f703c7709cbf534d1d3f",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_09_smbas_c2c3.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_09_smbas_c2c3.py",
+    "sha256": "e5e82bb6417813fd8c9a8715b9c774f1d6415a50f2e94fe8c7c9e41bdd6712d3",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_10_smbas_c1c2c3.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_10_smbas_c1c2c3.py",
+    "sha256": "002a8cafa360b424386298eb223ba8c68957f0298ab6c3169c3bf8b4b9ce21cc",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_11_csda_c4c3.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_11_csda_c4c3.py",
+    "sha256": "b9d1b75f6d9853d7b45c4d111b0ca2ee7c7ac0f9a59a729d03aca08c76e84eb0",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_12_csda_c3c2.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_12_csda_c3c2.py",
+    "sha256": "67be907475b762b1756a75e85743317e5aa661507bf1ef536a6da3c6332eb367",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_13_csda_c4c2.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_13_csda_c4c2.py",
+    "sha256": "7ad2819aed89fbb1e991ea18f2e3504a317005915dc457172da28646f810ce95",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_14_mcar_global.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_14_mcar_global.py",
+    "sha256": "32ae3c03645d1e126cc9ab474f9d651f3dd00da3eb85b20c2114ab777a91fe85",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/local/suim_ablation_15_mcar_regional.py",
+    "resolved_config": "reproducibility/resolved_configs/local/suim_ablation_15_mcar_regional.py",
+    "sha256": "6deff41aa662e503e953eb2436615a5b700be4eb2f51d6ca681e423ad4d235b4",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/deeplabv3plus_r50_suim_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/deeplabv3plus_r50_suim_160k.py",
+    "sha256": "f50fc331b3efe0587951766656be2d1042dde1fbcc3c4ebdec14a9db5384e866",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/deeplabv3plus_r50_useg_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/deeplabv3plus_r50_useg_160k.py",
+    "sha256": "fddafb56e4d8e3f41be1e79ebd1032e1062c0aaf8bf41b181e21d2c71f5dccc8",
+    "dataset": "DUT-USEG",
+    "seed": 1238453581,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/hrnet_w18_suim_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/hrnet_w18_suim_160k.py",
+    "sha256": "2a76c6fe2b108a247d3e7dc8cf585319c0822bf47cd6802bc3ba6acce9ce73a9",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/hrnet_w18_useg_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/hrnet_w18_useg_160k.py",
+    "sha256": "dd5e1a75dd9fa816eabaf4098a1adb9483a62138dbbe288aaaee044cbc6666d9",
+    "dataset": "DUT-USEG",
+    "seed": 1238453581,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/hrnet_w32_suim_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/hrnet_w32_suim_160k.py",
+    "sha256": "57dd727479fd01cf805a66200bdd84152c855307f00bb0272ec7281d42e00028",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/hrnet_w32_useg_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/hrnet_w32_useg_160k.py",
+    "sha256": "fbab1d2e3a9b4850707f795ca4988199a9bb7f24db9d7b1338b787182b77a159",
+    "dataset": "DUT-USEG",
+    "seed": 1238453581,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/pspnet_r50_suim_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/pspnet_r50_suim_160k.py",
+    "sha256": "fcc1d38802ce135eda6392057fc95a1b72065f39a0af5e87f1c3e5ad396e401a",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/pspnet_r50_useg_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/pspnet_r50_useg_160k.py",
+    "sha256": "8d00db24832a228e366ef8e8ac748ec5f5069920fc85b36ebac23cc52f963655",
+    "dataset": "DUT-USEG",
+    "seed": 1238453581,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/san_vitb16_suim_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/san_vitb16_suim_160k.py",
+    "sha256": "6d3725179ca095024d60ec7ff33bd9e4985d387c90fb1ca31d0fa0381add5934",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/san_vitb16_useg_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/san_vitb16_useg_160k.py",
+    "sha256": "5c2024e4d37c59edeb35e51a2b6ae353eb9c8c8403dfeb438ed3a4f389b7eeb2",
+    "dataset": "DUT-USEG",
+    "seed": 1238453581,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/segnet_suim_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/segnet_suim_160k.py",
+    "sha256": "45c703a624fe31bb5945890fd1ecf188a82900ef73e867c76ffb868f39ae4cbe",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/segnet_useg_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/segnet_useg_160k.py",
+    "sha256": "cab0de714b9d2b6fe8f9aa861869c8789cfe56b6e9a5eb38c6169b6a1d5d0cb3",
+    "dataset": "DUT-USEG",
+    "seed": 1238453581,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/suimnet_vgg_suim_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/suimnet_vgg_suim_160k.py",
+    "sha256": "e1005798c29a7587e2184f84702cfbc7765e78b47044d7adf8a015f6da5bb2e8",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/suimnet_vgg_useg_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/suimnet_vgg_useg_160k.py",
+    "sha256": "f1521b4d6edde9368262d7b18194789cba3c0679040b75278e5d4acebc4f9b1a",
+    "dataset": "DUT-USEG",
+    "seed": 1238453581,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/uissnet_suim_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/uissnet_suim_160k.py",
+    "sha256": "d4c8c6340014d416c18605e784d66182924621bf95feb6c5a9c44f2ab3efce32",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/uissnet_useg_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/uissnet_useg_160k.py",
+    "sha256": "5a6c3b41409f58a16172daafc5e962f86c34320e07c43c382cb423d51728e1c6",
+    "dataset": "DUT-USEG",
+    "seed": 1238453581,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/unet_suim_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/unet_suim_160k.py",
+    "sha256": "9e43b45951cbade30ed1cdee9b594c32caa8d95f89dba00a7eef34a3fd1bd154",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/unet_useg_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/unet_useg_160k.py",
+    "sha256": "b1aa170e68b5ee4cfd0b9bc249acdfaef414bb857711b60b5d05286bdb203bc8",
+    "dataset": "DUT-USEG",
+    "seed": 1238453581,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/uwsegformer_suim_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/uwsegformer_suim_160k.py",
+    "sha256": "2d8fc7573e2e01731b4f20ad893226654d8dbf45df5d004d386533d68a7c27e9",
+    "dataset": "SUIM",
+    "seed": 1928516841,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "whole"
+  },
+  {
+    "config": "configs/paper_comparisons/uwsegformer_useg_160k.py",
+    "resolved_config": "reproducibility/resolved_configs/paper_comparisons/uwsegformer_useg_160k.py",
+    "sha256": "dd543df86e7a2412db14d54a9fccf98e6411475560897009aef47c57b7412d61",
+    "dataset": "DUT-USEG",
+    "seed": 1238453581,
+    "deterministic": false,
+    "batch_size": 4,
+    "validation_mode": "slide"
+  }
+]
